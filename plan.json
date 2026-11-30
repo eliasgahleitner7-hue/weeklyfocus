@@ -1,0 +1,29 @@
+{
+  "beispiel": true,
+  "weeks": [
+    {"kw": 49, "von": "2026-11-30", "bis": "2026-12-06", "fokus": "Version 1 der Wochenfokus-App live bringen.", "ziele": ["App am iPhone und MacBook nutzen", "Dreimal trainieren", "Fünf Fokusblöcke ohne Handy"]}
+  ],
+  "tagesrahmen": {"von": "07:00", "bis": "23:00"},
+  "categories": [
+    {"id": "arbeit", "label": "Arbeit", "farbe": "#8FB3D9"},
+    {"id": "training", "label": "Training", "farbe": "#9CCBB0"},
+    {"id": "fokus", "label": "Fokusarbeit", "farbe": "#BBA9DB"}
+  ],
+  "recurring": [
+    {"id": "fokus-morgen", "kategorie": "fokus", "tage": ["Di", "Do"], "von": "07:00", "bis": "08:00", "titel": "Eigenes Projekt"},
+    {"id": "arbeit-vormittag", "kategorie": "arbeit", "tage": ["Mo", "Di", "Mi", "Do", "Fr"], "von": "08:30", "bis": "12:30", "titel": "Arbeit"},
+    {"id": "arbeit-nachmittag", "kategorie": "arbeit", "tage": ["Mo", "Di", "Mi", "Do", "Fr"], "von": "13:15", "bis": "17:00", "titel": "Arbeit"},
+    {"id": "gym", "kategorie": "training", "tage": ["Mo", "Mi", "Fr"], "von": "18:00", "bis": "19:30", "titel": "Gym"},
+    {"id": "fokus-abend", "kategorie": "fokus", "tage": ["Mo", "Di", "Mi", "Do"], "von": "20:30", "bis": "22:30", "titel": "Eigenes Projekt"},
+    {"id": "fokus-samstag", "kategorie": "fokus", "tage": ["Sa"], "von": "09:00", "bis": "12:00", "titel": "Eigenes Projekt"},
+    {"id": "wochenplanung", "kategorie": "fokus", "tage": ["So"], "von": "18:00", "bis": "18:45", "titel": "Nächste Woche planen"}
+  ],
+  "exceptions": [
+    {"datum": "2026-12-02", "typ": "entfaellt", "block": "fokus-abend"},
+    {"datum": "2026-12-04", "typ": "verschoben", "block": "gym", "neu": {"datum": "2026-12-05", "von": "14:00", "bis": "15:30"}},
+    {"datum": "2026-12-03", "typ": "zusaetzlich", "id": "termin", "kategorie": "arbeit", "von": "17:30", "bis": "18:30", "titel": "Termin"}
+  ],
+  "bloecke": [
+    {"id": "lauf", "datum": "2026-12-06", "kategorie": "training", "von": "10:00", "bis": "11:00", "titel": "Laufen"}
+  ]
+}
